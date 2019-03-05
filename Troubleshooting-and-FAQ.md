@@ -61,7 +61,7 @@ Delete the following folders from C:\Program Files (x86)\Steam\config (Given ste
 ###### Safe mode
 - This happens after a crash, disable it and restart your PC
 
-- This can happen if you have installed OpenVR Input Emulator but have not applied the patch from step 8 of the following guide [[here|https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Oculus-Rift--&-Vive-Trackers-setup]]
+- This can happen if you have installed OpenVR Input Emulator but have not applied the patch. Uninstall input emulator or apply the patch described [[here|https://github.com/sharkyh20/OpenVR-InputEmulator/releases/]]
 
 - If you downloaded OpenVR Advanced Settings from the Reddit guide, or have not updated it in a while, be sure to reinstall all software to ensure it is up to date from the following [[guide|https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Oculus-Rift--&-Vive-Trackers-setup]]
 	
@@ -86,15 +86,15 @@ then press and hold the Power button for 10 seconds. This should reset the track
 
 ###### No headset detected
 	
-- Make sure your config file has been modified as per step 2 in the following [[guide|https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Oculus-Rift--&-Vive-Trackers-setup]]
+- Make sure you have run the installer for the [[latest space calibrator|https://github.com/pushrax/OpenVR-SpaceCalibrator/releases/latest]] with SteamVR **closed**. If your issue persists send a screenshot of your install window after it has completed as well as any errors the installer gave you.
 			
-- This error usually means the tracker dongles aren't plugged in or are having issues pairing with the tracker. Plug the small black/blue dongle that came with the tracker into the included cradle and place it away from your PC, preferable with line-of-sight to your play area and try again.
+- This error usually means the tracker dongles aren't plugged in or are having issues pairing with the tracker. Plug the small black/blue dongle that came with the tracker into the included cradle and place it away from your PC, preferably with line-of-sight to your play area and try again.
 		
 ### Calibrator
 	
 ###### Jitter/Avatar jumping up and down repeatedly
 
-- This is an issue with the 0.5 version of the playspace calibrator, fix it (and also fix playspace mover compatiblity) by downloading the most recent version from step 9 in the [[setup guide|https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Oculus-Rift--&-Vive-Trackers-setup]]
+- This is an issue with the 0.5 version of the playspace calibrator, fix it (and also fix playspace mover compatibility) by downloading the [[latest space calibrator|https://github.com/pushrax/OpenVR-SpaceCalibrator/releases/latest]]
 	
 ###### File not specified
 		
@@ -102,7 +102,7 @@ then press and hold the Power button for 10 seconds. This should reset the track
 
 ###### Trackers getting offset overtime
 
-- This is normal, due to the nature of how this setup works (two separate playspaces set on top of eachother). If it happens while in VRChat and the offset is not too big, you can simply change avatars and change back so you go back into the T-Pose tracking state. Small offsets wont matter too much due to how VRChat's tracking works, so binding back in will correct these. Otherwise you can just recalibrate.
+- This is normal, due to the nature of how this setup works (two separate playspaces set on top of each other). If it happens while in VRChat and the offset is not too big, you can simply change avatars and change back so you go back into the T-Pose tracking state. Small offsets won't matter too much due to how VRChat's tracking works, so binding back in will correct these. Otherwise, you can just recalibrate.
 
 ###### Couldn't connect to driver
 
@@ -110,7 +110,7 @@ then press and hold the Power button for 10 seconds. This should reset the track
 
 - If steamVR IS running, this can happen for multiple reasons; first and foremost ensure steamVR isn't in safe mode. If it is, you will see a box above the steamVR window and a button stating "Disable Safe Mode." Click this, restart steamVR, and try again.
 
-- If steamVR is not in safe mode, try the following: Close steamVR -> run the 0.6b installer again -> open steamVR and try again.
+- If steamVR is not in safe mode, try the following: Close steamVR -> run the calibrator installer again -> open steamVR and try again.
 
 ###### The calibration isn't working!
 - Extreme steps from start to finish:
