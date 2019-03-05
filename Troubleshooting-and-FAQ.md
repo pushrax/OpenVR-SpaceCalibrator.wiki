@@ -36,7 +36,7 @@ if you want to give your tracker the best possible quality of tracking make sure
 		
   ###### reboot vive devices/headset
   ###### how to align trackers manually
-   These steps come from the Reddit guide, which is now slightly outdated. Check the guide posted in #welcome for the most up to date info (<https://gist.github.com/Ind3xOnGitHub/e807e674478d4b2036dc8f28634649a8>)
+   These steps come from the Reddit guide, which is now slightly outdated. Check the guide posted in #welcome for the most up to date info [[here|https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Oculus-Rift--&-Vive-Trackers-setup]]
 	
 ### SteamVR 
 
@@ -61,9 +61,9 @@ Delete the following folders from C:\Program Files (x86)\Steam\config (Given ste
 ###### Safe mode
 - This happens after a crash, disable it and restart your PC
 
-- This can happen if you have installed OpenVR Input Emulator but have not applied the patch from step 8 of the following guide (<https://gist.github.com/Ind3xOnGitHub/e807e674478d4b2036dc8f28634649a8>)
+- This can happen if you have installed OpenVR Input Emulator but have not applied the patch from step 8 of the following guide [[here|https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Oculus-Rift--&-Vive-Trackers-setup]]
 
-- If you downloaded OpenVR Advanced Settings from the Reddit guide, or have not updated it in a while, be sure to reinstall all software to ensure it is up to date from the following guide (<https://gist.github.com/Ind3xOnGitHub/e807e674478d4b2036dc8f28634649a8>)
+- If you downloaded OpenVR Advanced Settings from the Reddit guide, or have not updated it in a while, be sure to reinstall all software to ensure it is up to date from the following [[guide|https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Oculus-Rift--&-Vive-Trackers-setup]]
 	
 ###### I already have two controllers connected
 
@@ -86,7 +86,7 @@ then press and hold the Power button for 10 seconds. This should reset the track
 
 ###### No headset detected
 	
-- Make sure your config file has been modified as per step 2 in the following guide (<https://gist.github.com/Ind3xOnGitHub/e807e674478d4b2036dc8f28634649a8>)
+- Make sure your config file has been modified as per step 2 in the following [[guide|https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Oculus-Rift--&-Vive-Trackers-setup]]
 			
 - This error usually means the tracker dongles aren't plugged in or are having issues pairing with the tracker. Plug the small black/blue dongle that came with the tracker into the included cradle and place it away from your PC, preferable with line-of-sight to your play area and try again.
 		
@@ -94,11 +94,11 @@ then press and hold the Power button for 10 seconds. This should reset the track
 	
 ###### Jitter/Avatar jumping up and down repeatedly
 
-- This is an issue with the 0.5 version of the playspace calibrator, fix it (and also fix playspace mover compatiblity) by downloading the most recent version from step 9 in the setup guide (<https://gist.github.com/Ind3xOnGitHub/e807e674478d4b2036dc8f28634649a8>)
+- This is an issue with the 0.5 version of the playspace calibrator, fix it (and also fix playspace mover compatiblity) by downloading the most recent version from step 9 in the [[setup guide|https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Oculus-Rift--&-Vive-Trackers-setup]]
 	
 ###### File not specified
 		
-- SteamVR may have gone into safe mode which can cause some issues. Try closing SteamVR, and restarting your PC. If your issues persist, make sure that you followed all the steps from the guide (<https://gist.github.com/Ind3xOnGitHub/e807e674478d4b2036dc8f28634649a8>) closely and try again.
+- SteamVR may have gone into safe mode which can cause some issues. Try closing SteamVR, and restarting your PC. If your issues persist, make sure that you followed all the steps from the [[guide|https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Oculus-Rift--&-Vive-Trackers-setup]]
 
 ###### Trackers getting offset overtime
 
@@ -143,7 +143,7 @@ then press and hold the Power button for 10 seconds. This should reset the track
 - <https://dl.vive.com/Tracker/FAQ/Tracker_FAQ_V1.6.pdf>
 
 ###### Extreme tracking loss/Flyaway
-- Check the centre button of your trackers, if they are grey that means you are using the first version of the vive trackers. These trackers are known to be extremely susceptible to interference from the oculus tracking system and not much can be done about this. If you are able to get a spare oculus touch controller, the hip tracker (which should be the worst offender) can be replaced with this, following the guide here <https://gist.github.com/kaaori/b1428b9111b4d8cd11658ac1ac44f6e9>
+- Check the centre button of your trackers, if they are grey that means you are using the first version of the vive trackers. These trackers are known to be extremely susceptible to interference from the oculus tracking system and not much can be done about this. If you are able to get a spare oculus touch controller, the hip tracker (which should be the worst offender) can be replaced with this, following the [[guide|https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Oculus-Rift--&-Vive-Trackers-setup]]
 
 ### Vrchat
 
