@@ -1,4 +1,3 @@
-# Oculus Rift + Vive Trackers setup
 It's recommended to use the VIVE Trackers 2018 since they have less interference with the Oculus Touch controllers.
 
 I recommend you to join this Discord server if you have any questions: <https://discord.gg/bkRgTVw>.
