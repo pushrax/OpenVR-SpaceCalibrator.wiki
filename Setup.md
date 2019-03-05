@@ -28,3 +28,6 @@ As part of first time setup, or when you make a change to your space (e.g. move 
 ### Calibration outside VR
 
 You can calibrate without using the dashboard overlay by unminimizing Space Calibrator after opening SteamVR (it starts minimized). This is required if you're calibrating for a lone HMD without any devices in its tracking system.
+
+### Complete setup
+For a complete guide from start to finish for the overall hybrid setup, check the gist [here](https://gist.github.com/Ind3xOnGitHub/e807e674478d4b2036dc8f28634649a8)
