@@ -94,6 +94,8 @@ then press and hold the Power button for 10 seconds. This should reset the track
 ###### No headset detected
 	
 - Make sure you have run the installer for the [[latest space calibrator|https://github.com/pushrax/OpenVR-SpaceCalibrator/releases/latest]] with SteamVR **closed**. If your issue persists send a screenshot of your install window after it has completed as well as any errors the installer gave you.
+
+- If you have installed the space calibrator and the issue persists, open the folder which contains the space calibrator at `C:\Program Files\OpenVR-SpaceCalibrator` and follow the gif below [[here|https://i.imgur.com/2cO9fxK.gif]] `OpenVR-SpaceCalibrator.exe -activatemultipledrivers`
 			
 - This error usually means the tracker dongles aren't plugged in or are having issues pairing with the tracker. Plug the small black/blue dongle that came with the tracker into the included cradle and place it away from your PC, preferably with line-of-sight to your play area and try again.
 		
