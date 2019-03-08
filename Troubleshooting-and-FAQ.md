@@ -49,7 +49,7 @@ if you want to give your tracker the best possible quality of tracking make sure
 	4. **DO NOT TURN ON ANY VIVE DEVICES**
 	5. Copy chaperone and enable "Paste automatically"
 
-- https://streamable.com/2e0zl This video details the steps to fix this issue.
+- (Old way) Use OpenVR-AdvancedSettings to copy the chaperone. Video: https://streamable.com/2e0zl
 
 ###### Config cleanup (list from Dj Lukis.LT)
 
