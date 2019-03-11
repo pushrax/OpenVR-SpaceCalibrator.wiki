@@ -13,7 +13,7 @@ _Written by Ind3x. Thanks to Dj Lukis.LT, Kaori and tach for several additional 
 4. Download and install __[OpenVR SpaceCalibrator](https://github.com/pushrax/OpenVR-SpaceCalibrator/releases/latest)__
 5. (Optional, if you need Playspace Mover) Download and install __[OpenVR AdvancedSettings](https://github.com/OpenVR-Advanced-Settings/OpenVR-AdvancedSettings/releases/latest)__
 6. Open SteamVR.
-7. Pair your Trackers. Do that one by one: Connect the first one, pair it. Connect the second one, pair it. Connect the third one, pair it. [Official instructions by HTC](https://www.vive.com/eu/support/accessory/category_howto/pairing-vive-tracker.html)
+7. Pair your Trackers. Do that one by one: Connect the first one, pair it. Connect the second one, pair it. Connect the third one, pair it. __[[In depth pairing instructions.|Troubleshooting and FAQ#pairing-instructions]]__
 8. Turn off the Trackers and put on your Oculus Rift.
 9. Open `SPACE CAL` within the SteamVR overlay and click `Copy Chaperone Bounds to profile`
 10. Turn on the first Tracker (don't worry, it will show up in a completely different place than you would expect)
