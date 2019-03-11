@@ -104,7 +104,7 @@ then press and hold the Power button for 10 seconds. This should reset the track
 	1. Restart steamVR & unplug all dongles
 	2. Plug in ONE dongle
 	3. Open the pair device window
-	4. Pair the tracker
+	4. [[Pair the tracker|Troubleshooting-and-FAQ#pairing]]
 	5. Unplug the dongle
 	6. Repeat for the rest
 	
