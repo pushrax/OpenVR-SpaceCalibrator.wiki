@@ -43,11 +43,11 @@ if you want to give your tracker the best possible quality of tracking make sure
 ###### Head stuck in floor
 
 - The [[latest space calibrator|https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Oculus-Rift--&-Vive-Trackers-setup]] now fixes this for you. If it doesn't follow these steps:
-	1. Disable "Paste automatically"
+	1. Uncheck "Paste Chaperone Bounds automatically"
 	2. Close steamVR
 	3. Open steamVR
 	4. **DO NOT TURN ON ANY VIVE DEVICES**
-	5. Copy chaperone and enable "Paste automatically"
+	5. Copy chaperone and check "Paste Chaperone Bounds automatically"
 
 - (Old way) Use OpenVR-AdvancedSettings to copy the chaperone. Video: https://streamable.com/2e0zl
 
