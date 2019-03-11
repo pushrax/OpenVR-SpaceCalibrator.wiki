@@ -25,10 +25,13 @@ Accessories/extras:
 4. Wait for the light to turn green, and then repeat for the other trackers.
 
 ###### Basestation setup
+**Preface:** The basestations do not need to connect to your computer in any way (usb/bluetooth) for normal functionality, they simply need to be plugged into the wall and configured as below
+
 1. Position your basestations in opposing corners of your room, placed above your head tilted down, making sure they can still see eachother (ceiling fan etc may cause problems without a sync cable)
 2. Plug your basestations into the wall (**NOTE:** Basestations do NOT need to be plugged into your PC, only the wall)
 3. Change the channel (letter on the front) on one basestation to **b** and the other to **c**. Do this by pressing the button on the back to cycle through the channels.
 4. Once the light at the top of the basestations turns green you should be ready to continue with the steps.
+
 _**The basestations will NOT show up on steamVR until a tracker is paired, turned on, and tracking in your play area**_
 
 # Tracking
