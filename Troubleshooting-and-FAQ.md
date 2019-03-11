@@ -16,6 +16,14 @@ Accessories/extras:
 - 1x 3.5mm audio cable (acts as the sync cable, make sure to set your channels to A and b if you are using this)
 - ^ Ensure this cable has enough length to comfortably reach both base stations.
 
+# Pairing Instructions
+================================
+
+1. On the SteamVR window, select the dropdown -> Devices -> Pair Controller (Pair tracker will not appear for this setup)
+2. Once the window appears, press and hold the centre button on tracker until the light on the tracker turns on.
+3. Let go of the centre button, then press and hold again until the tracker begins blinking
+4. Wait for the light to turn green, and then repeat for the other trackers.
+
 # Tracking
 ================================
 
