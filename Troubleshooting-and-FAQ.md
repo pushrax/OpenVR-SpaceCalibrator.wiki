@@ -71,7 +71,7 @@ if you want to give your tracker the best possible quality of tracking make sure
 
 ###### Config cleanup (list from Dj Lukis.LT)
 
-Delete the following folders from C:\Program Files (x86)\Steam\config (Given steam is in C drive)
+Delete the following files and folders from C:\Program Files (x86)\Steam\config (Given steam is in C drive)
 - 01spacecalibrator
 - lighthouse
 - oculus
