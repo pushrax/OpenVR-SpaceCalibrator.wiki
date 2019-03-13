@@ -58,6 +58,17 @@ if you want to give your tracker the best possible quality of tracking make sure
 	
 ### SteamVR 
 
+###### Manual config modification
+
+1. Open the file `Steam\config\steamvr.vrsettings` with Windows' Notepad and add the following to the beginning of the `steamvr` section.
+```json
+"steamvr": {
+  "requireHmd": false,
+  "activateMultipleDrivers": true,
+```
+[Click here to see a short video on how to do that.](https://cdn.discordapp.com/attachments/453627478594945034/526485667287400468/Xh7itiwDx2.gif)
+2. Restart SteamVR
+
 ###### Head stuck in floor
 
 - The [[latest space calibrator|https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Oculus-Rift--&-Vive-Trackers-setup]] now fixes this for you. If it doesn't follow these steps:
