@@ -67,6 +67,7 @@ if you want to give your tracker the best possible quality of tracking make sure
   "activateMultipleDrivers": true,
 ```
 [Click here to see a short video on how to do that.](https://cdn.discordapp.com/attachments/453627478594945034/526485667287400468/Xh7itiwDx2.gif)
+
 2. Restart SteamVR
 
 ###### Head stuck in floor
