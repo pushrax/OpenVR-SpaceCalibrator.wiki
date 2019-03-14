@@ -21,6 +21,7 @@ Accessories/extras:
 ###### Pairing
 _It is recommended to plug in one dongle at a time when pairing. Plug in a dongle, complete steps 1-4, plug in the next dongle and repeat._
 
+0. Plug in a tracker dongle
 1. On the SteamVR window, select the dropdown -> Devices -> Pair Controller (Pair tracker will not appear for this setup)
 2. Once the window appears, press and hold the centre button on tracker until the light on the tracker turns on.
 3. Let go of the centre button, then press and hold again until the tracker begins blinking
