@@ -59,6 +59,7 @@ if you want to give your tracker the best possible quality of tracking make sure
 ### SteamVR 
 
 ###### Manual config modification
+**Before doing any of these methods _CLOSE STEAMVR_.**
 
 1. Open the file `C:\Program Files (x86)\Steam\config\steamvr.vrsettings`* with Windows' Notepad and add the following to the beginning of the `steamvr` section.
 ```json
@@ -72,9 +73,16 @@ if you want to give your tracker the best possible quality of tracking make sure
 
 2. Restart SteamVR
 
-###### Automated config modification
+###### Automated config modification 1 (bat)
+1. Download the following [[.bat file|https://cdn.discordapp.com/attachments/453627478594945034/555889097261187072/ActivateMultipleDrivers.bat]]
+2. Place it in the install directory of SpaceCalibrator: `C:\Program Files\OpenVR-SpaceCalibrator`
+3. Run it.
+
+###### Automated config modification 2 (manual)
 1. Open the folder containing the SpaceCalibrator `C:\Program Files\OpenVR-SpaceCalibrator`
 2. Follow the steps in this [gif.](https://cdn.discordapp.com/attachments/453627478594945034/555442363808481300/79YDHoAIBa.gif)
+
+
 ###### Head stuck in floor
 
 - The [[latest space calibrator|https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Oculus-Rift--&-Vive-Trackers-setup]] now fixes this for you. If it doesn't follow these steps:
