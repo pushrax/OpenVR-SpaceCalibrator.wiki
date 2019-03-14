@@ -60,18 +60,20 @@ if you want to give your tracker the best possible quality of tracking make sure
 
 ###### Manual config modification
 
-1. Open the file `Steam\config\steamvr.vrsettings` with Windows' Notepad and add the following to the beginning of the `steamvr` section.
+1. Open the file `C:\Program Files (x86)\Steam\config\steamvr.vrsettings`* with Windows' Notepad and add the following to the beginning of the `steamvr` section.
 ```json
 "steamvr": {
   "requireHmd": false,
   "activateMultipleDrivers": true,
 ```
+*Directory may be different if you installed steam to another folder.
+
 [Click here to see a short video on how to do that.](https://cdn.discordapp.com/attachments/453627478594945034/526485667287400468/Xh7itiwDx2.gif)
 
 2. Restart SteamVR
 
 ###### Automated config modification
-1. Open the folder containing the SpaceCalibrator (C:\Program Files\OpenVR-SpaceCalibrator)
+1. Open the folder containing the SpaceCalibrator `C:\Program Files\OpenVR-SpaceCalibrator`
 2. Follow the steps in this [gif.](https://cdn.discordapp.com/attachments/453627478594945034/555442363808481300/79YDHoAIBa.gif)
 ###### Head stuck in floor
 
