@@ -74,7 +74,7 @@ if you want to give your tracker the best possible quality of tracking make sure
 2. Restart SteamVR
 
 ###### Automated config modification 1 (bat)
-1. Download the following [[.bat file|https://cdn.discordapp.com/attachments/453627478594945034/555889097261187072/ActivateMultipleDrivers.bat]]
+1. Download the following [[.bat file|https://cdn.discordapp.com/attachments/453627478594945034/555889097261187072/ActivateMultipleDrivers.bat]] _or_ create a .bat file containing `OpenVR-SpaceCalibrator.exe -activatemultipledrivers`
 2. Place it in the install directory of SpaceCalibrator: `C:\Program Files\OpenVR-SpaceCalibrator`
 3. Run it.
 
