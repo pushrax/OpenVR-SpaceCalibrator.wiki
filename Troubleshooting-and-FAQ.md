@@ -67,7 +67,6 @@ if you want to give your tracker the best possible quality of tracking make sure
 1. Open the file `C:\Program Files (x86)\Steam\config\steamvr.vrsettings`* with Windows' Notepad and add the following to the beginning of the `steamvr` section.
 ```json
 "steamvr": {
-  "requireHmd": false,
   "activateMultipleDrivers": true,
 ```
 *Directory may be different if you installed steam to another folder.
