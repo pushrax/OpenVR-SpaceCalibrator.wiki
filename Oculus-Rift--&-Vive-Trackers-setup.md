@@ -5,6 +5,8 @@ You can also check [this document](https://github.com/pushrax/OpenVR-SpaceCalibr
 
 If you found any issues with this guide, please contact us on Discord or create and an issue within this repository.
 
+**NOTE:** If your trackers are not showing up in the SteamVR desktop window, follow the configuration editing steps which can be found [[here|Troubleshooting-and-FAQ#manual-config-modification]]. You **must** close SteamVR before doing any of the listed methods.
+
 _Written by Ind3x. Thanks to Dj Lukis.LT, Kaori and tach for several additional hints._
 
 0. Set up your basestations as per the guide [[here|Troubleshooting and FAQ#basestation-setup]]
