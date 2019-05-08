@@ -154,6 +154,10 @@ then press and hold the Power button for 10 seconds. This should reset the track
 		
 - SteamVR may have gone into safe mode which can cause some issues. Try closing SteamVR, and restarting your PC. If your issues persist, make sure that you followed all the steps from the [[guide|https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Oculus-Rift--&-Vive-Trackers-setup]]
 
+###### My Config File Won't Save
+
+- Currently, the calibrator makes the assumption that SteamVR is installed in the same directory as steam. The fix at the moment is to reinstall SteamVR such that it is located in the `Steam/steamapps/common/` directory.
+
 ###### Trackers getting offset overtime
 
 - This is normal, due to the nature of how this setup works (two separate playspaces set on top of each other). If it happens while in VRChat and the offset is not too big, you can simply change avatars and change back so you go back into the T-Pose tracking state. Small offsets won't matter too much due to how VRChat's tracking works, so binding back in will correct these. Otherwise, you can just recalibrate.
