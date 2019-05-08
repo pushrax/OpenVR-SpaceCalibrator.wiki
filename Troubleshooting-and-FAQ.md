@@ -156,7 +156,9 @@ then press and hold the Power button for 10 seconds. This should reset the track
 
 ###### My Config File Won't Save
 
-- Currently, the calibrator makes the assumption that SteamVR is installed in the same directory as steam. The fix at the moment is to reinstall SteamVR such that it is located in the `Steam/steamapps/common/` directory. The calibrator will also attempt to save the file to the working directory, but it usually will need to be run as Administrator to successfully save this way.
+- Currently, the calibrator makes the assumption that SteamVR is installed in the same directory as steam. The fix at the moment is to reinstall SteamVR such that it is located in the `Steam/steamapps/common/` directory.
+
+- Alternatively, if the above step does not work, navigate to `Steam\config\` and create a folder named `01spacecalibrator` and restart SteamVR
 
 ###### Trackers getting offset overtime
 
