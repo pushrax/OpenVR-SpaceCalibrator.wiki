@@ -1,3 +1,18 @@
+# Hi! As of Sep. 10 2019, you may notice some things are different or broken!! Please be patient as things are adjusted to work with the new SteamVR version (1.7.15)
+
+# Temporary workarounds
+================================
+###### My trackers are way below my body/the ground!
+- Clear your calibration in Space Cal and create another one.
+
+###### I use the oculus controller as my hip and it's below the floor!
+- You will need to install OpenVR Input Emulator. Install it from its GitHub page [[here|https://github.com/matzman666/OpenVR-InputEmulator/releases]] and **apply the patch described [[here|https://github.com/sharkyh20/OpenVR-InputEmulator/releases/]]** or else it will **NOT** work
+
+### More fixes will be posted as they are come across, please be patient.
+
+
+***
+
 # Space Calibrator FAQ
 
 If any of the below cannot solve your issue, please join this Discord: https://discord.gg/m7g2Wyj
