@@ -6,7 +6,7 @@
 - Clear your calibration in Space Cal and create another one.
 
 ###### My view is way above the ground!
-- In space cal, untick "Paste chaperone bounds automatically" and restart SteamVR
+- Presuming the setup was working in the past, in Space Cal: untick "Paste chaperone bounds automatically" and restart SteamVR
 - Once loaded **WITHOUT TURNING ON TRACKERS** click on "Copy chaperone bounds" again.
 
 ###### I use the oculus controller as my hip and it's below the floor!
