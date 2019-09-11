@@ -15,7 +15,7 @@
 - Save this as a profile, and then whenever you launch VR and wish to use your hip tracker, open Input Emulator, select the tracker from the box and select said profile.
 
 
-##### Playspace mover is snapping me back to the center and SteamVR says my room setup is invalid even after pasting my chaperone profile
+###### Playspace mover is snapping me back to the center and SteamVR says my room setup is invalid even after pasting my chaperone profile
 [Follow these steps](https://i.imgur.com/0kLhFbj.png) to attempt a quick re-calibration of your playspace
 
 ### More fixes will be posted as they are come across, please be patient.
