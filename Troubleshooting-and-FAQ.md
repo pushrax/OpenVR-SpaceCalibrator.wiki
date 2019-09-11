@@ -3,7 +3,7 @@
 ###### Nothing is showing up in SteamVR anymore!!
 -  Please check your [[config file|Troubleshooting-and-FAQ#manual-config-modification]] and make sure it was not reset by the update, this may happen.
 
-# Temporary workarounds
+# Pertinent FAQ
 ================================
 ###### My trackers are way below my body/the ground!
 - Clear your calibration in Space Cal and create another one.
