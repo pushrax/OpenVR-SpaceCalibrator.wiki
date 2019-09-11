@@ -22,6 +22,7 @@
 - [Follow these steps](https://i.imgur.com/0kLhFbj.png) to attempt a quick re-calibration of your playspace
 
 ### More fixes will be posted as they are come across, please be patient.
+- If none of the above work, please try [[clearing all SteamVR Configs|Troubleshooting-and-FAQ#config-cleanup-list-from-dj-lukislt]] and reinstalling SpaceCal to start from a fresh working state
 
 
 ***
