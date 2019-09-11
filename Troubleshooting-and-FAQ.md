@@ -5,6 +5,10 @@
 ###### My trackers are way below my body/the ground!
 - Clear your calibration in Space Cal and create another one.
 
+###### My view is way above the ground!
+- In space cal, untick "Paste chaperone bounds automatically" and restart SteamVR
+- Once loaded **WITHOUT TURNING ON TRACKERS** click on "Copy chaperone bounds" again.
+
 ###### I use the oculus controller as my hip and it's below the floor!
 - You will need to install OpenVR Input Emulator. Install it from its GitHub page [[here|https://github.com/matzman666/OpenVR-InputEmulator/releases]] and **apply the patch described [[here|https://github.com/sharkyh20/OpenVR-InputEmulator/releases/]]** or else it will **NOT** work
 - Open Input Emulator in the SteamVR dashboard (same area as Space Cal) and select the LIV tracker from the dropdown. Click "Device Offsets" and check the box named "Enable Offsets" and adjust the value marked "Y" in the bottom box named Driver Offsets. For reference, I had to increase it to +165 to get it back to its normal location.
