@@ -13,6 +13,7 @@
 ###### My view is way above the ground!
 - Presuming the setup was working in the past, in Space Cal: untick "Paste chaperone bounds automatically" and restart SteamVR
 - Once loaded **WITHOUT TURNING ON TRACKERS** click on "Copy chaperone bounds" again.
+- After pasting your new chaperone bounds, back out to the main SteamVR menu, select "Library", and launch the game from this menu instead.
 
 ###### I use the oculus controller as my hip and it's below the floor!
 - You will need to install OpenVR Input Emulator. Install it from its GitHub page [[here|https://github.com/matzman666/OpenVR-InputEmulator/releases]] and **apply the patch described [[here|https://github.com/sharkyh20/OpenVR-InputEmulator/releases/]]** or else it will **NOT** work
