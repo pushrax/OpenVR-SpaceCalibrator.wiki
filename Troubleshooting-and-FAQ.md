@@ -250,9 +250,7 @@ then press and hold the Power button for 10 seconds. This should reset the track
 - If you do make your own models, the settings (wrench) icon in the CATs plugin contains a tick box for the "Full body fix" which needs to be checked before pressing "Fix Model"
 
 #### Why does my viewpoint go into my chest when I lay down?
-- This is another avatar issue, and is a lot less common to be fixed on public models as it is not automated through the main method of creating avatars.
+- ~~If you make your own avatars: <https://cdn.discordapp.com/attachments/441208173551026180/538938136592646154/unknown.png>~~
+- ~~DO make a backup of your avatar before doing this, as when the issue is fixed in vrchat, it may cause unintended results.~~ NOTE THAT THIS WILL BREAK YOUR AVATARS WHEN THE FBT FIXES GO LIVE
 
-- If you make your own avatars: <https://cdn.discordapp.com/attachments/441208173551026180/538938136592646154/unknown.png>
-- DO make a backup of your avatar before doing this, as when the issue is fixed in vrchat, it may cause unintended results.
-
-- If you do not make your own avatars: This is something that you will need to experiment with to find an avatar that works best for you
+- ~~If you do not make your own avatars: This is something that you will need to experiment with to find an avatar that works best for you~~ Ideally the new FBT fixes will make this no longer an issue. If you are still experiencing it on avatars that have not been "Neck-fixed" open a bug ticket on the VRChat canny.
