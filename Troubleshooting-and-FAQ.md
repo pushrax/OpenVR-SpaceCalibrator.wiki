@@ -8,6 +8,8 @@
 ###### My trackers are way below my body/the ground!
 - Clear your calibration in Space Cal and create another one.
 
+
+###### My head is NOT in the ground, but my room setup is still wrong!
 ###### My view is way above the ground!
 - Presuming the setup was working in the past, in Space Cal: untick "Paste chaperone bounds automatically" and restart SteamVR
 - Once loaded **WITHOUT TURNING ON TRACKERS** click on "Copy chaperone bounds" again.
