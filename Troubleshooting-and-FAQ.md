@@ -41,7 +41,7 @@ If any of the below cannot solve your issue, please join this Discord: https://d
 ================================
 
 Bare minimum:
-- 1x Oculus rift
+- 1x Oculus rift (CV1 OR Rift S will work with this setup)
 - 2x HTC Vive Base Station (1 can be used on channel "A" if saving money)
 - 3x HTC Vive Trackers (2018/Blue center logo)
 
@@ -50,6 +50,7 @@ Accessories/extras:
 - 2x CCTV camera wall mounts OR 2x tripods (for mounting the base stations)
 - 1x 3.5mm audio cable (acts as the sync cable, make sure to set your channels to A and b if you are using this)
 - ^ Ensure this cable has enough length to comfortably reach both base stations.
+
 
 # Pairing Instructions and Initial Setup
 ================================
