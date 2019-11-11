@@ -16,7 +16,7 @@ If you found any issues with this guide, please contact us on Discord or create 
 
 _Written by Ind3x. Thanks to Dj Lukis.LT, Kaori and tach for several additional hints._
 
-0. Set up your basestations as per the guide [[here|Troubleshooting and FAQ#basestation-setup]]
+0. Set up your basestations as per the guide [[here|Troubleshooting and FAQ#basestation-setup]] (TL;DR opposite corners with line of sight to eachother, and on channels `b` and `c`)
 1. Connect the Oculus Rift and the Oculus Sensors to your PC. Turn on the VIVE Base Stations.
 2. Install __SteamVR__, start it and finish the tutorial if necessary
 3. Close SteamVR
