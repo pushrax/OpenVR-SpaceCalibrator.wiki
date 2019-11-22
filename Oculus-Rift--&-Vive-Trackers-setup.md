@@ -34,7 +34,7 @@ _Written by Ind3x. Thanks to Dj Lukis.LT, Kaori and tach for several additional 
 15. Open VRChat and have fun
 16. When SteamVR complains about an uncalibrated play area: Go back to the main menu, then game library and then VRChat a second time
 17. (Do this only when everything above works) Update your Trackers and the Base Stations:
-    1. [Instructions by HTC for the Trackers](https://vive.com/eu/support/accessory/category_howto/updating-the-firmware.html)
+    1. [Instructions by HTC for the Trackers](https://www.vive.com/eu/support/wireless-tracker/category_howto/updating-the-firmware.html)
     2. [Instructions by HTC for the Base Stations](https://vive.com/eu/support/vive/category_howto/updating-the-base-stations-via-cable-connection.html)
 
 _Updated: 05.03.2019_
