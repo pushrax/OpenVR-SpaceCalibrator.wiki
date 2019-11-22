@@ -230,6 +230,10 @@ then press and hold the Power button for 10 seconds. This should reset the track
 ##### THIS SHOULD ONLY BE RECOMMENDED AS A LAST RESORT AND ONLY FOR BASESTATIONS WITH 9 RED LIGHTS (HTC non-pre units). DO AT OWN RISK.
 - Your basestations may have had an issue when updating firmware, or a bug in the old firmware may have made your basestations unstable. Follow the guide linked here: <https://steamcommunity.com/app/358720/discussions/0/385428458171928063/>, in the comment by BoFHay (the valve developer comment). 
 
+###### My Index/2.0 Basestations aren't working! - Troubleshooting steps from Dj Lukis.LT
+- If you have not updated your trackers to the latest firmware, they will not work on 2.0 basestations. Update them by following the [[steps|https://www.vive.com/eu/support/wireless-tracker/category_howto/updating-the-firmware.html]] provided by the official vive website.
+- If they still do not appear after updating your trackers, make sure that the stations themselves are up to date by following the [[steps|https://www.vive.com/eu/support/vive/category_howto/updating-the-base-stations-via-cable-connection.html]] provided by the official vive website
+
 ### Trackers
 
 ###### Why do my trackers look checkered?
