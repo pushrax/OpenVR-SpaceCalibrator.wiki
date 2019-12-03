@@ -234,6 +234,10 @@ then press and hold the Power button for 10 seconds. This should reset the track
 - If you have not updated your trackers to the latest firmware, they will not work on 2.0 basestations. Update them by following the [[steps|https://www.vive.com/eu/support/wireless-tracker/category_howto/updating-the-firmware.html]] provided by the official vive website.
 - If they still do not appear after updating your trackers, make sure that the stations themselves are up to date by following the [[steps|https://www.vive.com/eu/support/vive/category_howto/updating-the-base-stations-via-cable-connection.html]] provided by the official vive website
 
+###### Only one of my Index/2.0 Basestations is recognized at a time!
+- You likely need to set up the channels for your basestations. There is a small hole on the back which you can insert a paperclip into to change the channel, do this for one basestation and check if both now show up in steamVR.
+
+
 ### Trackers
 
 ###### Why do my trackers look checkered?
