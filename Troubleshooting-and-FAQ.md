@@ -96,6 +96,8 @@ if you want to give your tracker the best possible quality of tracking make sure
    These steps come from the Reddit guide, which is now slightly outdated. Check the guide posted in #welcome for the most up to date info [[here|https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Oculus-Rift--&-Vive-Trackers-setup]]
 	
 ### SteamVR 
+###### Advanced Settings modification:
+Advanced settings now has the ability to toggle this setting within their SteamVR Menu. Download the [latest release](https://github.com/OpenVR-Advanced-Settings/OpenVR-AdvancedSettings/releases) and enable it [here](https://github.com/OpenVR-Advanced-Settings/OpenVR-AdvancedSettings/#--steamvr-page)
 
 ###### Manual config modification
 **Before doing any of these methods _CLOSE STEAMVR_.**
