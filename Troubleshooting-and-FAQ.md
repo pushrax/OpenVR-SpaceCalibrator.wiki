@@ -4,7 +4,7 @@
 - Please ping Kaori#0420 in the [[discord|https://discord.gg/m7g2Wyj]] with a front-facing picture of your impacted basestation, and the last time it was working for you.
 
 ###### Nothing is showing up in SteamVR anymore!!
--  Please check your [[config file|Troubleshooting-and-FAQ#manual-config-modification]] and make sure it was not reset by the update, this may happen.
+-  Please check your [[config file|Troubleshooting-and-FAQ#steamvr]] and make sure it was not reset by the update, this may happen.
 
 # Pertinent FAQ for SteamVR 1.7.15
 ================================
