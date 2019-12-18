@@ -1,8 +1,5 @@
 # Hi! As of Sep. 10 2019, you may notice some things are different or broken!! Please be patient as things are adjusted to work with the new SteamVR version (1.7.15)
 
-###### My basestation suddenly started blinking a red light?!
-- Please ping Kaori#0420 in the [[discord|https://discord.gg/m7g2Wyj]] with a front-facing picture of your impacted basestation, and the last time it was working for you.
-
 ###### Nothing is showing up in SteamVR anymore!!
 -  Please check your [[config file|Troubleshooting-and-FAQ#steamvr]] and make sure it was not reset by the update, this may happen.
 
@@ -19,13 +16,11 @@
 - After pasting your new chaperone bounds, back out to the main SteamVR menu, select "Library", and launch the game from this menu instead.
 
 ###### I use the oculus controller as my hip and it's below the floor!
-- You will need to install OpenVR Input Emulator. Install it from its GitHub page [[here|https://github.com/matzman666/OpenVR-InputEmulator/releases]] and **apply the patch described [[here|https://github.com/sharkyh20/OpenVR-InputEmulator/releases/]]** or else it will **NOT** work
-- Open Input Emulator in the SteamVR dashboard (same area as Space Cal) and select the LIV tracker from the dropdown. Click "Device Offsets" and check the box named "Enable Offsets" and adjust the value marked "Y" in the bottom box named Driver Offsets. For reference, I had to increase it to +165 to get it back to its normal location.
-- Save this as a profile, and then whenever you launch VR and wish to use your hip tracker, open Input Emulator, select the tracker from the box and select said profile.
+- Check [this document](https://gist.github.com/kaaori/b1428b9111b4d8cd11658ac1ac44f6e9) for the most recent LIV Virtual Object driver and use it instead of the old version.
 
 
 ###### Playspace mover is snapping me back to the center and SteamVR says my room setup is invalid even after pasting my chaperone profile
-- [Follow these steps](https://i.imgur.com/0kLhFbj.png) to attempt a quick re-calibration of your playspace
+- [Follow these steps](https://media.discordapp.net/attachments/441662347141054476/656928324731273227/NewRoomRecalibrate.jpg) to attempt a quick re-calibration of your playspace
 
 ### More fixes will be posted as they are come across, please be patient.
 - If none of the above work, please try [[clearing all SteamVR Configs|Troubleshooting-and-FAQ#config-cleanup-list-from-dj-lukislt]] and reinstalling SpaceCal to start from a fresh working state
