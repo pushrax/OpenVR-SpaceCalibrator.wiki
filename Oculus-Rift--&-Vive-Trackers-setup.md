@@ -21,7 +21,8 @@ _Written by Ind3x. Thanks to Dj Lukis.LT, Kaori and tach for several additional 
 2. Install __SteamVR__, start it and finish the tutorial if necessary
 3. Close SteamVR
 4. Download and install __[OpenVR SpaceCalibrator](https://github.com/pushrax/OpenVR-SpaceCalibrator/releases/latest)__
-5. (Optional, if you need Playspace Mover) Download and install __[OpenVR AdvancedSettings](https://github.com/OpenVR-Advanced-Settings/OpenVR-AdvancedSettings/releases/latest)__ To set up the bindings for space drag, follow the quick start guide [here](https://i.imgur.com/XRPgtgP.jpg)
+5. (Optional, if you need Playspace Mover) Download and install __[OpenVR AdvancedSettings](https://github.com/OpenVR-Advanced-Settings/OpenVR-AdvancedSettings/releases/latest)__ 
+    * To set up the bindings for space drag, follow the quick start guide [here](https://i.imgur.com/XRPgtgP.jpg)
 6. Open SteamVR.
 7. Pair your Trackers. Do that one by one: Connect the first dongle, pair it with a tracker. Connect the second one, pair it. Connect the third one, pair it. __[[In depth pairing instructions.|Troubleshooting and FAQ#pairing-instructions-and-initial-setup]]__
 8. Turn off the Trackers and put on your Oculus Rift.
