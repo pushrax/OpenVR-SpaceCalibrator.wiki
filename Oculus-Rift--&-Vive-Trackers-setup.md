@@ -1,10 +1,3 @@
-# HI! As of Sep. 10 2019, you may notice some things are different or broken!! Please be patient as things are adjusted to work with the new SteamVR version (1.7.15) 
-### Please read the suggestions posted at the top section [here](https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Troubleshooting-and-FAQ) for some temporary workarounds!
-
-
-
-***
-
 It's recommended to use the VIVE Trackers 2018 since they have less interference with the Oculus Touch controllers.
 
 I recommend you to join this Discord server if you have any questions: <https://discord.gg/bkRgTVw>.
