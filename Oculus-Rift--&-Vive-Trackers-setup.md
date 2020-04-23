@@ -1,4 +1,4 @@
-It's recommended to use the VIVE Trackers 2018 since they have less interference with the Oculus Touch controllers.
+It's recommended to use the VIVE Trackers 2018 (blue logo) since they have less interference with the Oculus Touch controllers.
 
 I recommend you to join this Discord server if you have any questions: <https://discord.gg/bkRgTVw>.
 You can also check [this document](https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Troubleshooting-and-FAQ) for fixes to common issues.
