@@ -1,7 +1,5 @@
-# Hi! As of Sep. 10 2019, you may notice some things are different or broken!! Please be patient as things are adjusted to work with the new SteamVR version (1.7.15)
-
 ###### Nothing is showing up in SteamVR anymore!!
--  Please check your [[config file|Troubleshooting-and-FAQ#steamvr]] and make sure it was not reset by the update, this may happen.
+-  Please check your [[config file|Troubleshooting-and-FAQ#steamvr]] and make sure it was not reset by the update, this may happen. The space calibrator should automatically update this on launch, but it is always good to check if it still is not working!
 
 # Pertinent FAQ for SteamVR 1.7.15
 ================================
